@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Running Shoes",
+    "price": 4500,
+    "image": "assets/shoes.jpg",
+    "description": "Lightweight running shoes for everyday performance."
+  },
+  {
+    "id": 2,
+    "name": "Sports T-Shirt",
+    "price": 1200,
+    "image": "assets/tshirt.jpg",
+    "description": "Breathable fabric for comfort during workouts."
+  },
+  {
+    "id": 3,
+    "name": "Fitness Watch",
+    "price": 6500,
+    "image": "assets/watch.jpg",
+    "description": "Track your performance with precision."
+  }
+]
